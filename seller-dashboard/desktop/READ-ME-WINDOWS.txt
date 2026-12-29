@@ -1,0 +1,13 @@
+NAVAZANO.CZ DASHBOARD FOR WINDOWS
+
+1. Right-click the downloaded zip file and choose "Extract All". Do not start it from inside the zip.
+2. Open the extracted folder and double-click "Navazano" (Navazano.cmd).
+   If Windows shows a blue warning, click "More info" and then "Run anyway".
+3. A black window shows your name and password. The dashboard opens by itself.
+4. Keep the black window open while you work. Close it to stop the program.
+
+Shortcut: right-click "Navazano", then "Send to" > "Desktop (create shortcut)".
+Lost the first password? Press Windows+R, type  %LOCALAPPDATA%\Navazano  and open OWNER-LOGIN.txt.
+
+This version works only on this computer. Sellers cannot open it from their phones.
+For that, put the dashboard on a server: see program\app\README.md.

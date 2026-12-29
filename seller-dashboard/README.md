@@ -144,3 +144,8 @@ Your password is printed in the window. Open http://localhost:3000. The data is 
 
 Node.js with built-in SQLite (`node:sqlite`), no npm packages. Run the tests with `npm test`.
 `lib/api.js` has the rules and permissions, `public/app.js` the pages, `public/i18n.js` all Czech and English texts.
+
+## Desktop program (Windows and Mac)
+
+`desktop/build.sh` makes `Navazano-Windows.zip` and `Navazano-Mac.zip`: unzip, double-click, nothing to install.
+The program runs only on that one computer and has its own data. Sellers need the server version (part 2).

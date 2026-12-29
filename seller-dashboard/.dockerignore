@@ -2,3 +2,4 @@ data
 .env
 .git
 test
+desktop/dist/

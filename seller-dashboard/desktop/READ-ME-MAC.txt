@@ -1,0 +1,14 @@
+NAVAZANO.CZ DASHBOARD FOR MAC
+
+1. Double-click the downloaded zip file to unpack it, then open the folder.
+2. Double-click "Navazano.command".
+   If the Mac blocks it: open System Settings > Privacy & Security, scroll down and click "Open Anyway".
+   It may ask this a second time for "node".
+3. A terminal window shows your name and password. The dashboard opens by itself.
+4. Keep that window open while you work. Close it to stop the program.
+
+Lost the first password? In Finder choose Go > Go to Folder, type
+~/Library/Application Support/Navazano  and open OWNER-LOGIN.txt.
+
+This version works only on this computer. Sellers cannot open it from their phones.
+For that, put the dashboard on a server: see program/app/README.md.
