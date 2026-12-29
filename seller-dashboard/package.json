@@ -1,0 +1,13 @@
+{
+  "name": "navazano-seller-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private seller dashboard for navazano.cz",
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server.js",
+    "reset-owner": "node reset-owner.js",
+    "test": "node --test"
+  }
+}
